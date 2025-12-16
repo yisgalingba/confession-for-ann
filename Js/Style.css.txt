@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For You, Ann 💜</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Background Music -->
+  <iframe class="music"
+    src="https://open.spotify.com/embed/track/2QZ7WLBE8h2y1Y5Fb8RYbH"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+  </iframe>
+
+  <div class="container">
+
+    <img class="gwen" 
+      src="https://i.pinimg.com/originals/1f/36/7f/1f367f7e7b6bb1dfc8b4b7fdc9a5c2bb.png"
+      alt="Gwen Stacy">
+
+    <h1 class="title">Hi 💜</h1>
+    <p class="subtitle">Put your name below</p>
+
+    <input type="text" id="nameInput" placeholder="Put your name here..." />
+    <button onclick="checkName()">Enter</button>
+
+    <div id="message" class="hidden">
+      <h2>Hi! I want to tell you something!</h2>
+
+      <div class="letter">
+<pre>
+yow
+I don’t really know where to begin, because reading your letter made me feel so many things all at once. It made me smile, it made my chest feel heavy, and it reminded me how deeply words can matter when they come from a sincere heart. Everything you said was honest, kind, and beautiful. It means more to me than I can explain to know that someone sees me the way you do.
+
+I’ve always felt your care, even during the times when you didn’t say anything out loud. I noticed it in the small gestures, the quiet presence, and the way you were always there without needing to be seen. I never took that for granted. You’ve always been someone important to me—someone I respect, someone I feel safe around, someone whose presence feels comforting in a way that’s hard to explain.
+
+That moment yesterday, when you hugged me… I didn’t want to let go either. I wanted to stay there a little longer, to pause time just for a moment. And when we finally pulled away and I walked out of that door, a part of me wanted to run back into your arms. Seeing you cry was something I couldn’t bear. I tried to stay strong, to hold myself together, but the truth is, I was already breaking inside.
+
+I didn’t cry right away. I thought I could handle it. But the moment I stepped outside, the tears came. Quietly at first, then uncontrollably. I didn’t expect it. I didn’t plan it. It just happened—because goodbyes are heavier when they involve people who matter.
+
+Right now, my life feels like it’s standing at the edge of something new and uncertain. Going abroad means change, growth, and challenges I don’t fully understand yet. I don’t have all the answers, and I don’t want to say anything I’m not completely sure of. But I want you to know this: your feelings are not something I will ever forget or dismiss. They matter. And you matter.
+
+Thank you—for everything.
+For the time, the patience, the care, and even the moments that seemed small but meant more than you probably realized. Even though we didn’t always have much time together, every moment we shared was genuine. Those memories are something I’ll carry with me, no matter where I go.
+
+I’m sorry that I won’t be there for Christmas, New Year, your graduation, your birthday, and all the moments we would’ve celebrated together. It hurts knowing I’ll miss those days. But please know that even from far away, I’ll be thinking of you during each one of them. Distance doesn’t erase care—it just changes the way it exists.
+
+Every time I pray, every time I wish for something good, I include you.
+I pray for your happiness, your peace, and your growth.
+
+Somewhere along the way, you became someone who makes my heart feel lighter.
+And now… I feel butterflies.
+
+Take care of yourself, okay?
+
+— Anakins
+</pre>
+      </div>
+
+      <div class="dedication">
+        <h3>🎵 Just The Way You Are – Bruno Mars</h3>
+        <p>
+          “Oh, her eyes, her eyes, make the stars look like they're not shining  
+          Her hair, her hair, falls perfectly without her trying
